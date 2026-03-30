@@ -1,0 +1,34 @@
+[tool.poetry]
+name = "lmf"
+version = "0.1.0"
+description = ""
+authors = ["chico1506 <Telemark@2>"]
+readme = "README.md"
+packages = [{include = "*", from="src"}]
+
+[tool.poetry.scripts]
+di-interpol = "src.interpol_di_rates.main:main"
+matrix = "src.correlation_matrix.main:main"
+smartfit = "src.smartfit_word_cloud.main:main"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+scipy = "^1.14.1"
+beautifulsoup4 = "^4.12.3"
+matplotlib = "^3.9.2"
+pandas = "^2.2.3"
+requests = "^2.32.3"
+openpyxl = "^3.1.5"
+yfinance = "^0.2.48"
+seaborn = "^0.13.2"
+pypdf = "^5.1.0"
+wordcloud = "^1.9.4"
+
+
+[tool.poetry.group.dev.dependencies]
+ipython = "^8.29.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
