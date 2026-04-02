@@ -14,7 +14,6 @@ smartfit = "src.smartfit_word_cloud.main:main"
 [tool.poetry.dependencies]
 python = "^3.12"
 scipy = "^1.14.1"
-beautifulsoup4 = "^4.12.3"
 matplotlib = "^3.9.2"
 pandas = "^2.2.3"
 requests = "^2.32.3"

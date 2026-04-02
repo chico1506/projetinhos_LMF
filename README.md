@@ -12,15 +12,8 @@ curva interpolada de juros
 ivo Excel e salva um gráfic
 o de interpolação. 
 
-NOTE: o códico tem um erro: quando o 
-ajuste ainda não foi feito no site
-da B3, como o códico usa a função
-datetime.today(), ele usa o dia de
-hoje e não a ultima atualização 
-do site da B3. Esse erro gera distorções grandes
-no vertices de vencimento mais próximos.
-Concertar isso é relativamente fácil, é só usar o data de última atualização
-do site da B3, ao invés da função datetime.today().
+O código usa a data de última atualização reportada pela B3 (campo BizDt do XML)
+ao invés de datetime.today(), evitando distorções nos vértices mais próximos.
 
 __-> correlation_matrix__
 
